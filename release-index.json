@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-19T10:40:00.000Z",
+  "updatedAt": "2026-12-19T15:38:59.237Z",
   "repository": "https://github.com/SSP-DOC/SSP-ArtifactRepository",
   "notice": "SSP 为闭源项目；此索引与分发仓库仅记录已发布版本与安装包，不包含任何源代码。",
   "releases": [
@@ -58,6 +58,25 @@
           "size": 21286,
           "contentType": "application/vnd.android.package-archive",
           "download": "https://github.com/SSP-DOC/SSP-ArtifactRepository/releases/download/v1.2.0-beta.34-android/SSP-WebView-v1.2.0-beta.34.apk"
+        }
+      ]
+    },
+    {
+      "tag": "v1.3.0-beta.39-android",
+      "name": "SSP TWA 客户端 1.3.0-beta.39（Android · Trusted Web Activity）",
+      "channel": "beta",
+      "prerelease": true,
+      "platform": "android",
+      "businessVersion": "1.13.0-beta.39",
+      "frameworkVersion": "1.3.0-beta.39",
+      "frameworkVersionCode": 5,
+      "publishedAt": "2026-12-19T15:38:59.236Z",
+      "assets": [
+        {
+          "name": "SSP-TWA-v1.3.0-beta.39.apk",
+          "size": 25382,
+          "contentType": "application/vnd.android.package-archive",
+          "download": "https://github.com/SSP-DOC/SSP-ArtifactRepository/releases/download/v1.3.0-beta.39-android/SSP-TWA-v1.3.0-beta.39.apk"
         }
       ]
     }

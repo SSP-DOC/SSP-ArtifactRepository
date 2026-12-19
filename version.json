@@ -1,24 +1,23 @@
 {
   "schema": 3,
-  "updatedAt": "2026-12-19T03:31:30.050Z",
+  "updatedAt": "2026-12-19T15:36:36.217Z",
   "channel": "beta",
   "stableFrom": "2027-01-01",
   "latest": {
-    "business": "1.9.0-beta.34",
+    "business": "1.13.0-beta.39",
     "framework": "1.2.0-beta.34",
     "frameworkVersionCode": 4,
     "asOf": "2026-12-19"
   },
   "business": {
-    "version": "1.9.0-beta.34",
+    "version": "1.13.0-beta.39",
     "build": "20261219",
     "releasedAt": "2026-12-19",
     "changes": [
-      "feat(docs): 开发者/用户文档中心与后台 MD 上传",
-      "fix(auth): 登录注册弹窗退出键与顶栏重复登录按钮",
-      "refactor(brand): 全量更名旧缩写为 ssp",
-      "fix(desktop): Electron 本地开发加载地址与进程清理",
-      "feat(release): Beta 版本体系与发布矩阵"
+      "feat(pwa): manifest/ServiceWorker/图标，支持添加到主屏幕与离线壳缓存",
+      "feat(twa): Trusted Web Activity 客户端替代 WebView，assetlinks 数字资产验证",
+      "feat(ui): 应用内开屏动画与底部 Tab 居中",
+      "fix(build): 修复 bump-version 缺失 existsSync 导入"
     ],
     "entry": "https://www.kmsdszx.cn/",
     "channel": "beta"
@@ -46,6 +45,20 @@
     "label": "SSP Windows 业务版 1.0.0",
     "download": "https://github.com/SSP-DOC/SSP-ArtifactRepository/releases/download/v1.0.0-desktop/SSP.Setup.1.0.0.exe"
   },
+  "pwa": {
+    "version": "1.13.0-beta.39",
+    "entry": "https://www.kmsdszx.cn/",
+    "manifest": "/manifest.webmanifest",
+    "installHint": "在浏览器菜单中选择「添加到主屏幕」即可安装，全屏运行并支持离线壳缓存。",
+    "twa": {
+      "version": "1.3.0-beta.39",
+      "versionCode": 5,
+      "minSdk": 24,
+      "targetSdk": 35,
+      "label": "SSP TWA 客户端 1.3.0-beta.39（Android · 竖屏 · Trusted Web Activity）",
+      "download": "https://github.com/SSP-DOC/SSP-ArtifactRepository/releases/download/v1.3.0-beta.39-android/SSP-TWA-v1.3.0-beta.39.apk"
+    }
+  },
   "matrix": [
     {
       "business": "1.0.0",
@@ -56,7 +69,7 @@
       "note": "官方 Release：Windows 业务版 + Android WebView 框架"
     },
     {
-      "business": "1.9.0-beta.34",
+      "business": "1.13.0-beta.39",
       "windows": null,
       "androidFramework": "1.2.0-beta.34",
       "linux": null,
@@ -639,6 +652,96 @@
       "commit": "6493a23",
       "date": "2026-12-19",
       "subject": "feat(mobile): 大规模优化移动端布局与交互并锁定竖屏",
+      "release": {
+        "official": true,
+        "platforms": [
+          "android"
+        ],
+        "version": "1.2.0"
+      }
+    },
+    {
+      "version": "1.9.1-beta.35",
+      "frameworkVersion": "1.2.0-beta.34",
+      "frameworkVersionCode": null,
+      "channel": "beta",
+      "sequence": 35,
+      "kind": "patch",
+      "commit": "2836d80",
+      "date": "2026-12-19",
+      "subject": "fix(mobile): 用 Portal 修复发帖悬浮按钮随页面滚动",
+      "release": {
+        "official": true,
+        "platforms": [
+          "android"
+        ],
+        "version": "1.2.0"
+      }
+    },
+    {
+      "version": "1.10.0-beta.36",
+      "frameworkVersion": "1.2.0-beta.34",
+      "frameworkVersionCode": null,
+      "channel": "beta",
+      "sequence": 36,
+      "kind": "minor",
+      "commit": "3699f4d",
+      "date": "2026-12-19",
+      "subject": "feat(release): 迁移分发至公开库并修复版本树 Release 标记",
+      "release": {
+        "official": true,
+        "platforms": [
+          "android"
+        ],
+        "version": "1.2.0"
+      }
+    },
+    {
+      "version": "1.11.0-beta.37",
+      "frameworkVersion": "1.2.0-beta.34",
+      "frameworkVersionCode": null,
+      "channel": "beta",
+      "sequence": 37,
+      "kind": "minor",
+      "commit": "30580df",
+      "date": "2026-12-19",
+      "subject": "feat: 未登录禁止查看帖子并优化移动端顶栏品牌展示",
+      "release": {
+        "official": true,
+        "platforms": [
+          "android"
+        ],
+        "version": "1.2.0"
+      }
+    },
+    {
+      "version": "1.12.0-beta.38",
+      "frameworkVersion": "1.2.0-beta.34",
+      "frameworkVersionCode": null,
+      "channel": "beta",
+      "sequence": 38,
+      "kind": "minor",
+      "commit": "8b7cb5c",
+      "date": "2026-12-19",
+      "subject": "feat(ui): 放大品牌字号并将桌面端侧边栏改为加粗中文标识",
+      "release": {
+        "official": true,
+        "platforms": [
+          "android"
+        ],
+        "version": "1.2.0"
+      }
+    },
+    {
+      "version": "1.13.0-beta.39",
+      "frameworkVersion": "1.2.0-beta.34",
+      "frameworkVersionCode": null,
+      "channel": "beta",
+      "sequence": 39,
+      "kind": "minor",
+      "commit": "afd0b88",
+      "date": "2026-12-19",
+      "subject": "feat: 新增帮助中心与客服工单并优化帖子列表响应",
       "release": {
         "official": true,
         "platforms": [
