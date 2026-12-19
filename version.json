@@ -1,0 +1,651 @@
+{
+  "schema": 3,
+  "updatedAt": "2026-12-19T03:31:30.050Z",
+  "channel": "beta",
+  "stableFrom": "2027-01-01",
+  "latest": {
+    "business": "1.9.0-beta.34",
+    "framework": "1.2.0-beta.34",
+    "frameworkVersionCode": 4,
+    "asOf": "2026-12-19"
+  },
+  "business": {
+    "version": "1.9.0-beta.34",
+    "build": "20261219",
+    "releasedAt": "2026-12-19",
+    "changes": [
+      "feat(docs): 开发者/用户文档中心与后台 MD 上传",
+      "fix(auth): 登录注册弹窗退出键与顶栏重复登录按钮",
+      "refactor(brand): 全量更名旧缩写为 ssp",
+      "fix(desktop): Electron 本地开发加载地址与进程清理",
+      "feat(release): Beta 版本体系与发布矩阵"
+    ],
+    "entry": "https://www.kmsdszx.cn/",
+    "channel": "beta"
+  },
+  "framework": {
+    "version": "1.2.0-beta.34",
+    "versionCode": 4,
+    "releasedAt": "2026-12-19",
+    "changes": [
+      "WebView 框架：仅负责加载线上站点与提供版本桥接，不承载业务版本号"
+    ],
+    "channel": "beta",
+    "platforms": {
+      "android": {
+        "minSdk": 24,
+        "targetSdk": 35,
+        "releaseVersion": "1.2.0-beta.34",
+        "label": "SSP WebView 框架 1.2.0-beta.34（Android · 竖屏）",
+        "download": "https://github.com/SSP-DOC/SSP-ArtifactRepository/releases/download/v1.2.0-beta.34-android/SSP-WebView-v1.2.0-beta.34.apk"
+      }
+    }
+  },
+  "windowsRelease": {
+    "releaseVersion": "1.0.0",
+    "label": "SSP Windows 业务版 1.0.0",
+    "download": "https://github.com/SSP-DOC/SSP-ArtifactRepository/releases/download/v1.0.0-desktop/SSP.Setup.1.0.0.exe"
+  },
+  "matrix": [
+    {
+      "business": "1.0.0",
+      "windows": "1.0.0",
+      "androidFramework": "1.0.0",
+      "linux": null,
+      "official": true,
+      "note": "官方 Release：Windows 业务版 + Android WebView 框架"
+    },
+    {
+      "business": "1.9.0-beta.34",
+      "windows": null,
+      "androidFramework": "1.2.0-beta.34",
+      "linux": null,
+      "official": false,
+      "note": "当前构建（Beta；Android 仅为 WebView 框架）"
+    }
+  ],
+  "history": [
+    {
+      "version": "1.0.1-beta.1",
+      "frameworkVersion": "1.0.0",
+      "frameworkVersionCode": null,
+      "channel": "beta",
+      "sequence": 1,
+      "kind": "patch",
+      "commit": "eb727e3",
+      "date": "2026-12-15",
+      "subject": "chore(repo): 初始化仓库并添加许可证与说明",
+      "release": {
+        "official": true,
+        "platforms": [
+          "android"
+        ],
+        "version": "1.0.0"
+      }
+    },
+    {
+      "version": "1.1.0-beta.2",
+      "frameworkVersion": "1.0.0",
+      "frameworkVersionCode": null,
+      "channel": "beta",
+      "sequence": 2,
+      "kind": "minor",
+      "commit": "aa39738",
+      "date": "2026-12-15",
+      "subject": "feat(repo): 导入 SSP 全量源码（Web / Electron / Cloudflare API）",
+      "release": {
+        "official": true,
+        "platforms": [
+          "android"
+        ],
+        "version": "1.0.0"
+      }
+    },
+    {
+      "version": "1.1.1-beta.3",
+      "frameworkVersion": "1.0.0",
+      "frameworkVersionCode": null,
+      "channel": "beta",
+      "sequence": 3,
+      "kind": "patch",
+      "commit": "1803560",
+      "date": "2026-12-15",
+      "subject": "chore(repo): 合并初始 README 与 LICENSE 到主干",
+      "release": {
+        "official": true,
+        "platforms": [
+          "android"
+        ],
+        "version": "1.0.0"
+      }
+    },
+    {
+      "version": "1.1.2-beta.4",
+      "frameworkVersion": "1.0.0",
+      "frameworkVersionCode": null,
+      "channel": "beta",
+      "sequence": 4,
+      "kind": "patch",
+      "commit": "f9198c1",
+      "date": "2026-12-15",
+      "subject": "fix(upload): 长图改为原图上传并按原始比例完整预览",
+      "release": {
+        "official": true,
+        "platforms": [
+          "android"
+        ],
+        "version": "1.0.0"
+      }
+    },
+    {
+      "version": "1.1.3-beta.5",
+      "frameworkVersion": "1.0.0",
+      "frameworkVersionCode": null,
+      "channel": "beta",
+      "sequence": 5,
+      "kind": "patch",
+      "commit": "f3e9b4d",
+      "date": "2026-12-16",
+      "subject": "fix(ui): 修复移动端窄屏溢出并适配安全区",
+      "release": {
+        "official": true,
+        "platforms": [
+          "android"
+        ],
+        "version": "1.0.0"
+      }
+    },
+    {
+      "version": "1.1.4-beta.6",
+      "frameworkVersion": "1.0.0",
+      "frameworkVersionCode": null,
+      "channel": "beta",
+      "sequence": 6,
+      "kind": "patch",
+      "commit": "6e61e2e",
+      "date": "2026-12-16",
+      "subject": "fix(admin): 修复管理后台信息被悬浮球与长文本覆盖",
+      "release": {
+        "official": true,
+        "platforms": [
+          "android"
+        ],
+        "version": "1.0.0"
+      }
+    },
+    {
+      "version": "1.2.0-beta.7",
+      "frameworkVersion": "1.0.0",
+      "frameworkVersionCode": null,
+      "channel": "beta",
+      "sequence": 7,
+      "kind": "minor",
+      "commit": "ebcbdd8",
+      "date": "2026-12-16",
+      "subject": "feat(auth): 支持双账号视角、模块权限与公开个人主页",
+      "release": {
+        "official": true,
+        "platforms": [
+          "android"
+        ],
+        "version": "1.0.0"
+      }
+    },
+    {
+      "version": "1.3.0-beta.8",
+      "frameworkVersion": "1.0.0",
+      "frameworkVersionCode": null,
+      "channel": "beta",
+      "sequence": 8,
+      "kind": "minor",
+      "commit": "ecb9e5a",
+      "date": "2026-12-16",
+      "subject": "feat(user): 新增用户标签与稳定 UID 并加固自审防护",
+      "release": {
+        "official": true,
+        "platforms": [
+          "android"
+        ],
+        "version": "1.0.0"
+      }
+    },
+    {
+      "version": "1.4.0-beta.9",
+      "frameworkVersion": "1.0.0",
+      "frameworkVersionCode": null,
+      "channel": "beta",
+      "sequence": 9,
+      "kind": "minor",
+      "commit": "1d5bfcc",
+      "date": "2026-12-16",
+      "subject": "feat(music): 支持本地素材上传与拖拽排序并新增帖子权重",
+      "release": {
+        "official": true,
+        "platforms": [
+          "android"
+        ],
+        "version": "1.0.0"
+      }
+    },
+    {
+      "version": "1.4.1-beta.10",
+      "frameworkVersion": "1.0.0",
+      "frameworkVersionCode": null,
+      "channel": "beta",
+      "sequence": 10,
+      "kind": "patch",
+      "commit": "53fc791",
+      "date": "2026-12-16",
+      "subject": "refactor(music): 精简音乐栏目并修复桌面端图片预览",
+      "release": {
+        "official": true,
+        "platforms": [
+          "android"
+        ],
+        "version": "1.0.0"
+      }
+    },
+    {
+      "version": "1.4.2-beta.11",
+      "frameworkVersion": "1.0.0",
+      "frameworkVersionCode": null,
+      "channel": "beta",
+      "sequence": 11,
+      "kind": "patch",
+      "commit": "f2e75a1",
+      "date": "2026-12-16",
+      "subject": "fix(repo): 同步脚本支持删除远端文件",
+      "release": {
+        "official": true,
+        "platforms": [
+          "android"
+        ],
+        "version": "1.0.0"
+      }
+    },
+    {
+      "version": "1.4.3-beta.12",
+      "frameworkVersion": "1.0.0",
+      "frameworkVersionCode": null,
+      "channel": "beta",
+      "sequence": 12,
+      "kind": "patch",
+      "commit": "ff1f590",
+      "date": "2026-12-16",
+      "subject": "fix(post): 帖子卡片预览不再展示图片缩略图",
+      "release": {
+        "official": true,
+        "platforms": [
+          "android"
+        ],
+        "version": "1.0.0"
+      }
+    },
+    {
+      "version": "1.4.4-beta.13",
+      "frameworkVersion": "1.0.0",
+      "frameworkVersionCode": null,
+      "channel": "beta",
+      "sequence": 13,
+      "kind": "patch",
+      "commit": "d43a4d9",
+      "date": "2026-12-17",
+      "subject": "style(ui): UI 改为黑白原生简约配色",
+      "release": {
+        "official": true,
+        "platforms": [
+          "android"
+        ],
+        "version": "1.0.0"
+      }
+    },
+    {
+      "version": "1.4.5-beta.14",
+      "frameworkVersion": "1.0.0",
+      "frameworkVersionCode": null,
+      "channel": "beta",
+      "sequence": 14,
+      "kind": "patch",
+      "commit": "442338b",
+      "date": "2026-12-17",
+      "subject": "fix(brand): 重绘硬朗线条黑白 Logo 并绕过缓存",
+      "release": {
+        "official": true,
+        "platforms": [
+          "android"
+        ],
+        "version": "1.0.0"
+      }
+    },
+    {
+      "version": "1.5.0-beta.15",
+      "frameworkVersion": "1.0.0",
+      "frameworkVersionCode": null,
+      "channel": "beta",
+      "sequence": 15,
+      "kind": "minor",
+      "commit": "ef93180",
+      "date": "2026-12-17",
+      "subject": "feat(ui): 图片改为折叠相册并支持计数切换",
+      "release": {
+        "official": true,
+        "platforms": [
+          "android"
+        ],
+        "version": "1.0.0"
+      }
+    },
+    {
+      "version": "1.5.1-beta.16",
+      "frameworkVersion": "1.0.0",
+      "frameworkVersionCode": null,
+      "channel": "beta",
+      "sequence": 16,
+      "kind": "patch",
+      "commit": "088abc1",
+      "date": "2026-12-17",
+      "subject": "fix(ui): 首页 Logo 容器改为方形并收紧悬浮标签",
+      "release": {
+        "official": true,
+        "platforms": [
+          "android"
+        ],
+        "version": "1.0.0"
+      }
+    },
+    {
+      "version": "1.5.2-beta.17",
+      "frameworkVersion": "1.0.0",
+      "frameworkVersionCode": null,
+      "channel": "beta",
+      "sequence": 17,
+      "kind": "patch",
+      "commit": "5aa2fed",
+      "date": "2026-12-17",
+      "subject": "fix(ui): 首页容器恢复圆形并缩小 Logo 避免越界",
+      "release": {
+        "official": true,
+        "platforms": [
+          "android"
+        ],
+        "version": "1.0.0"
+      }
+    },
+    {
+      "version": "1.5.3-beta.18",
+      "frameworkVersion": "1.0.0",
+      "frameworkVersionCode": null,
+      "channel": "beta",
+      "sequence": 18,
+      "kind": "patch",
+      "commit": "682993e",
+      "date": "2026-12-17",
+      "subject": "build(desktop): 配置 Windows NSIS 桌面安装包",
+      "release": {
+        "official": true,
+        "platforms": [
+          "android"
+        ],
+        "version": "1.0.0"
+      }
+    },
+    {
+      "version": "1.6.0-beta.19",
+      "frameworkVersion": "1.1.0-beta.19",
+      "frameworkVersionCode": 1,
+      "channel": "beta",
+      "sequence": 19,
+      "kind": "minor",
+      "commit": "c7d6e9c",
+      "date": "2026-12-17",
+      "subject": "feat(release): 建立 Web/App 双轨版本系统并支持轻量 APK 构建",
+      "release": {
+        "official": false,
+        "platforms": [],
+        "version": null
+      }
+    },
+    {
+      "version": "1.6.1-beta.20",
+      "frameworkVersion": "1.1.0-beta.19",
+      "frameworkVersionCode": null,
+      "channel": "beta",
+      "sequence": 20,
+      "kind": "patch",
+      "commit": "b39caa2",
+      "date": "2026-12-17",
+      "subject": "docs(repo): 统一 Commit 与 Issue 规范并补齐模板",
+      "release": {
+        "official": false,
+        "platforms": [],
+        "version": null
+      }
+    },
+    {
+      "version": "1.6.2-beta.21",
+      "frameworkVersion": "1.1.0-beta.19",
+      "frameworkVersionCode": null,
+      "channel": "beta",
+      "sequence": 21,
+      "kind": "patch",
+      "commit": "d6b58b6",
+      "date": "2026-12-17",
+      "subject": "fix(repo): 修正 Hook 可执行权限与变更日志链接",
+      "release": {
+        "official": false,
+        "platforms": [],
+        "version": null
+      }
+    },
+    {
+      "version": "1.6.3-beta.22",
+      "frameworkVersion": "1.1.0-beta.19",
+      "frameworkVersionCode": null,
+      "channel": "beta",
+      "sequence": 22,
+      "kind": "patch",
+      "commit": "aa613d9",
+      "date": "2026-12-17",
+      "subject": "style(ui): 黑白基调下补充克制的强调色与状态色",
+      "release": {
+        "official": false,
+        "platforms": [],
+        "version": null
+      }
+    },
+    {
+      "version": "1.7.0-beta.23",
+      "frameworkVersion": "1.1.0-beta.19",
+      "frameworkVersionCode": null,
+      "channel": "beta",
+      "sequence": 23,
+      "kind": "minor",
+      "commit": "83c262e",
+      "date": "2026-12-18",
+      "subject": "feat(release): 文档中心、登录弹窗、更名与桌面本地加载上线",
+      "release": {
+        "official": false,
+        "platforms": [],
+        "version": null
+      }
+    },
+    {
+      "version": "1.7.1-beta.24",
+      "frameworkVersion": "1.1.0-beta.19",
+      "frameworkVersionCode": null,
+      "channel": "beta",
+      "sequence": 24,
+      "kind": "patch",
+      "commit": "00f188c",
+      "date": "2026-12-18",
+      "subject": "refactor(repo): 整理仓库脚本并优化版本迭代方案",
+      "release": {
+        "official": false,
+        "platforms": [],
+        "version": null
+      }
+    },
+    {
+      "version": "1.7.2-beta.25",
+      "frameworkVersion": "1.1.0-beta.19",
+      "frameworkVersionCode": null,
+      "channel": "beta",
+      "sequence": 25,
+      "kind": "patch",
+      "commit": "82dc772",
+      "date": "2026-12-18",
+      "subject": "fix(repo): 修正 REST 推送脚本解析重命名路径",
+      "release": {
+        "official": false,
+        "platforms": [],
+        "version": null
+      }
+    },
+    {
+      "version": "1.8.0-beta.26",
+      "frameworkVersion": "1.1.0-beta.19",
+      "frameworkVersionCode": null,
+      "channel": "beta",
+      "sequence": 26,
+      "kind": "minor",
+      "commit": "91df074",
+      "date": "2026-12-18",
+      "subject": "feat(care): 新增暖心树洞与搜索危机引导",
+      "release": {
+        "official": false,
+        "platforms": [],
+        "version": null
+      }
+    },
+    {
+      "version": "1.8.1-beta.27",
+      "frameworkVersion": "1.1.0-beta.19",
+      "frameworkVersionCode": null,
+      "channel": "beta",
+      "sequence": 27,
+      "kind": "patch",
+      "commit": "376adcd",
+      "date": "2026-12-18",
+      "subject": "style(care): 优化暖心树洞卡片布局",
+      "release": {
+        "official": false,
+        "platforms": [],
+        "version": null
+      }
+    },
+    {
+      "version": "1.8.2-beta.28",
+      "frameworkVersion": "1.1.0-beta.19",
+      "frameworkVersionCode": null,
+      "channel": "beta",
+      "sequence": 28,
+      "kind": "patch",
+      "commit": "d08a438",
+      "date": "2026-12-18",
+      "subject": "fix(ui): 补全按钮默认内边距与暖心树洞按钮高度",
+      "release": {
+        "official": false,
+        "platforms": [],
+        "version": null
+      }
+    },
+    {
+      "version": "1.8.3-beta.29",
+      "frameworkVersion": "1.1.0-beta.19",
+      "frameworkVersionCode": null,
+      "channel": "beta",
+      "sequence": 29,
+      "kind": "patch",
+      "commit": "3151be0",
+      "date": "2026-12-18",
+      "subject": "style(care): 对称化写信与电话回访卡片布局",
+      "release": {
+        "official": false,
+        "platforms": [],
+        "version": null
+      }
+    },
+    {
+      "version": "1.8.4-beta.30",
+      "frameworkVersion": "1.1.0-beta.19",
+      "frameworkVersionCode": null,
+      "channel": "beta",
+      "sequence": 30,
+      "kind": "patch",
+      "commit": "dd0d85d",
+      "date": "2026-12-18",
+      "subject": "fix(care): 移除希望24小时热线",
+      "release": {
+        "official": false,
+        "platforms": [],
+        "version": null
+      }
+    },
+    {
+      "version": "1.8.5-beta.31",
+      "frameworkVersion": "1.1.1-beta.31",
+      "frameworkVersionCode": 2,
+      "channel": "beta",
+      "sequence": 31,
+      "kind": "patch",
+      "commit": "f3aabad",
+      "date": "2026-12-18",
+      "subject": "refactor(release): 改为业务版本与 WebView 框架版本",
+      "release": {
+        "official": false,
+        "platforms": [],
+        "version": null
+      }
+    },
+    {
+      "version": "1.8.6-beta.32",
+      "frameworkVersion": "1.1.2-beta.32",
+      "frameworkVersionCode": 3,
+      "channel": "beta",
+      "sequence": 32,
+      "kind": "patch",
+      "commit": "a9b82d0",
+      "date": "2026-12-19",
+      "subject": "fix(ui): 修复版本弹窗无效下载与移动端状态栏冲突",
+      "release": {
+        "official": false,
+        "platforms": [],
+        "version": null
+      }
+    },
+    {
+      "version": "1.8.7-beta.33",
+      "frameworkVersion": "1.1.2-beta.32",
+      "frameworkVersionCode": null,
+      "channel": "beta",
+      "sequence": 33,
+      "kind": "patch",
+      "commit": "e80ec6c",
+      "date": "2026-12-19",
+      "subject": "fix(release): 排除版本迭代提交并重建自洽版本历史",
+      "release": {
+        "official": false,
+        "platforms": [],
+        "version": null
+      }
+    },
+    {
+      "version": "1.9.0-beta.34",
+      "frameworkVersion": "1.2.0-beta.34",
+      "frameworkVersionCode": 4,
+      "channel": "beta",
+      "sequence": 34,
+      "kind": "minor",
+      "commit": "6493a23",
+      "date": "2026-12-19",
+      "subject": "feat(mobile): 大规模优化移动端布局与交互并锁定竖屏",
+      "release": {
+        "official": true,
+        "platforms": [
+          "android"
+        ],
+        "version": "1.2.0"
+      }
+    }
+  ]
+}

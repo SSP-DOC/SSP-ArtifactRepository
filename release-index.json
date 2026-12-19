@@ -1,0 +1,65 @@
+{
+  "schema": 1,
+  "updatedAt": "2026-12-19T10:40:00.000Z",
+  "repository": "https://github.com/SSP-DOC/SSP-ArtifactRepository",
+  "notice": "SSP 为闭源项目；此索引与分发仓库仅记录已发布版本与安装包，不包含任何源代码。",
+  "releases": [
+    {
+      "tag": "v1.0.0-desktop",
+      "name": "SSP Windows 业务版 1.0.0",
+      "channel": "stable",
+      "prerelease": false,
+      "platform": "windows",
+      "businessVersion": "1.0.0",
+      "frameworkVersion": null,
+      "frameworkVersionCode": null,
+      "publishedAt": "2026-12-17T05:12:02Z",
+      "assets": [
+        {
+          "name": "SSP.Setup.1.0.0.exe",
+          "size": 81682501,
+          "contentType": "application/octet-stream",
+          "download": "https://github.com/SSP-DOC/SSP-ArtifactRepository/releases/download/v1.0.0-desktop/SSP.Setup.1.0.0.exe"
+        }
+      ]
+    },
+    {
+      "tag": "v1.0.0-android",
+      "name": "SSP WebView 框架 1.0.0（Android）",
+      "channel": "stable",
+      "prerelease": false,
+      "platform": "android",
+      "businessVersion": "1.0.0",
+      "frameworkVersion": "1.0.0",
+      "frameworkVersionCode": null,
+      "publishedAt": "2026-12-17T07:22:45Z",
+      "assets": [
+        {
+          "name": "SSP-v1.0.0.apk",
+          "size": 21284,
+          "contentType": "application/vnd.android.package-archive",
+          "download": "https://github.com/SSP-DOC/SSP-ArtifactRepository/releases/download/v1.0.0-android/SSP-v1.0.0.apk"
+        }
+      ]
+    },
+    {
+      "tag": "v1.2.0-beta.34-android",
+      "name": "SSP WebView 框架 1.2.0-beta.34（Android · 竖屏）",
+      "channel": "beta",
+      "prerelease": true,
+      "platform": "android",
+      "businessVersion": "1.9.0-beta.34",
+      "frameworkVersion": "1.2.0-beta.34",
+      "frameworkVersionCode": 4,
+      "publishedAt": "2026-12-19T03:33:55Z",
+      "assets": [
+        {
+          "name": "SSP-WebView-v1.2.0-beta.34.apk",
+          "size": 21286,
+          "contentType": "application/vnd.android.package-archive",
+          "download": "https://github.com/SSP-DOC/SSP-ArtifactRepository/releases/download/v1.2.0-beta.34-android/SSP-WebView-v1.2.0-beta.34.apk"
+        }
+      ]
+    }
+  ]
+}
