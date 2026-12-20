@@ -1,19 +1,70 @@
 # Changelog
 
-SSP 更新迭代记录备份。业务版本按提交自动细化，Beta 阶段持续到 2027-01-01。
+所有重要变更均记录于此。业务版本按 Commit 自动细化，Beta 阶段持续到 2027-01-01。
 
-## 当前最新版本：业务 1.9.0-beta.34 · WebView 框架 1.2.0-beta.34（code 4）
+## 当前最新版本：业务 1.15.0-beta.41 · WebView 框架 1.4.0-beta.41（code 6）
+
+当前渠道：**Beta**。正式版计划从 2027-01-01 开始发布；Android 仅提供 WebView 框架，不单独标注业务版本。
 
 ### 业务版本 / 框架对应表
 
 | 业务版本 | Windows | Android 框架 | Linux | 官方 Release | 说明 |
 | --- | --- | --- | --- | --- | --- |
-| 1.0.0 | 1.0.0 | 1.0.0 | — | 是 | 官方 Release：Windows 业务版 + Android WebView 框架 | 
-| 1.9.0-beta.34 | — | 1.2.0-beta.34 | — | 否 | 当前构建（Beta；Android 仅为 WebView 框架） | 
+| 1.0.0 | 1.0.0 | 1.0.0 | — | 是 | 官方 Release：Windows 业务版 + Android WebView 框架 |
+| 1.15.0-beta.41 | — | 1.4.0-beta.41 | — | 否 | 当前构建（Beta；Android 仅为 WebView 框架） |
 
 ### 版本迭代日志
 
-## [1.9.0-beta.34] · 当前最新 - 2026-12-19
+## [1.15.0-beta.41] · 当前最新 - 2026-12-20
+
+- WebView 框架：1.4.0-beta.41（code 6）
+- 官方 Release：否；平台：无
+- 渠道：beta；类型：minor；Commit：c867492
+- 变更：feat(ui): 启动页本地化并在页面首屏就绪后放行
+
+## [1.14.0-beta.40] - 2026-12-19
+
+- WebView 框架：1.3.0-beta.40（code 5）
+- 官方 Release：是；平台：Android 框架
+- 渠道：beta；类型：minor；Commit：fdbb9d2
+- 变更：feat(pwa): PWA 可安装化与 TWA 客户端替代 WebView，新增开屏动画
+
+## [1.13.0-beta.39] - 2026-12-19
+
+- WebView 框架：1.2.0-beta.34
+- 官方 Release：是；平台：Android 框架
+- 渠道：beta；类型：minor；Commit：afd0b88
+- 变更：feat: 新增帮助中心与客服工单并优化帖子列表响应
+
+## [1.12.0-beta.38] - 2026-12-19
+
+- WebView 框架：1.2.0-beta.34
+- 官方 Release：是；平台：Android 框架
+- 渠道：beta；类型：minor；Commit：8b7cb5c
+- 变更：feat(ui): 放大品牌字号并将桌面端侧边栏改为加粗中文标识
+
+## [1.11.0-beta.37] - 2026-12-19
+
+- WebView 框架：1.2.0-beta.34
+- 官方 Release：是；平台：Android 框架
+- 渠道：beta；类型：minor；Commit：30580df
+- 变更：feat: 未登录禁止查看帖子并优化移动端顶栏品牌展示
+
+## [1.10.0-beta.36] - 2026-12-19
+
+- WebView 框架：1.2.0-beta.34
+- 官方 Release：是；平台：Android 框架
+- 渠道：beta；类型：minor；Commit：3699f4d
+- 变更：feat(release): 迁移分发至公开库并修复版本树 Release 标记
+
+## [1.9.1-beta.35] - 2026-12-19
+
+- WebView 框架：1.2.0-beta.34
+- 官方 Release：是；平台：Android 框架
+- 渠道：beta；类型：patch；Commit：2836d80
+- 变更：fix(mobile): 用 Portal 修复发帖悬浮按钮随页面滚动
+
+## [1.9.0-beta.34] - 2026-12-19
 
 - WebView 框架：1.2.0-beta.34（code 4）
 - 官方 Release：是；平台：Android 框架
