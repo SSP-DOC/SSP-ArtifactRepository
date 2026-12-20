@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-20T15:33:06.308Z",
+  "updatedAt": "2026-12-20T15:57:18.415Z",
   "repository": "https://github.com/SSP-DOC/SSP-ArtifactRepository",
   "notice": "SSP 为闭源项目；此索引与分发仓库仅记录已发布版本与安装包，不包含任何源代码。",
   "releases": [
@@ -40,7 +40,15 @@
           "contentType": "application/vnd.android.package-archive",
           "download": "https://github.com/SSP-DOC/SSP-ArtifactRepository/releases/download/v1.0.0-android/SSP-v1.0.0.apk"
         }
-      ]
+      ],
+      "status": "discontinued",
+      "discontinuedAt": "2026-12-20T15:57:18.414Z",
+      "notice": "已于 2026-12-20 停止供应，保留仅供历史追溯，不再推荐下载。",
+      "supersededBy": [
+        "v1.3.0-beta.41-android",
+        "v1.2.0-beta.34-android"
+      ],
+      "announcementUrl": "https://github.com/SSP-DOC/SSP-ArtifactRepository/issues/1"
     },
     {
       "tag": "v1.2.0-beta.34-android",
