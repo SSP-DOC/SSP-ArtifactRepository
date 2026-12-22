@@ -2,7 +2,7 @@
 
 本仓库是 **SSP · Student Service Platform** 的**官方公开分发仓库**，用于存放：
 
-- 各平台安装包（Release 资产：Windows 业务版、Android WebView 框架）
+- 各平台安装包（Release 资产）
 - 版本清单（`version.json`）
 - 发布索引（`release-index.json`）
 - 更新迭代记录（`CHANGELOG.md`）
@@ -16,15 +16,15 @@
 
 ## 下载
 
-请前往本仓库的 [Releases](../../releases) 页面下载对应平台的安装包：
+分发线已收敛为 **Android TWA 客户端** 与 **原生 App 测试版** 两条；Windows 业务版与 WebView 框架已停止供应，对应 Release 与 tag 已移除。
 
-| 平台 | 说明 | 版本标识 |
-| --- | --- | --- |
-| Windows | 业务正式版（含业务版本号） | `v1.0.0-desktop` |
-| Android | WebView 框架（仅加载线上站点，不承载业务版本） | `v1.0.0-android`、`v1.2.0-beta.34-android` |
+| 平台 | 说明 | 版本标识 | 状态 |
+| --- | --- | --- | --- |
+| Android | TWA 客户端（全屏、依赖设备 Chrome 与数字资产验证） | `v1.3.0-beta.41-android` | 当前可用 |
+| Android | 原生 App 测试版（带原生推送层） | — | 待发布 |
 
-- **Android 安装包仅为 WebView 框架**，业务内容全部由线上站点提供，版本检测只针对框架版本。
-- **Windows 是唯一带确定业务版本号的正式 Release。**
+- 业务内容全部由线上站点提供，客户端仅作外壳。
+- 只想使用平台功能：直接访问线上站点，无需安装任何客户端。
 - Linux 构建暂未提供。
 
 ## 版本信息
@@ -37,8 +37,8 @@
 ## 使用说明
 
 - 只想使用平台功能：直接访问线上站点，无需安装任何客户端。
-- 需要离线外壳：下载对应平台安装包；Android 分为稳定版与 Beta 框架版。
-- 更新提示：Android 客户端依据框架版本判断更新，Web / Windows 页面内容即时更新，不再单独提示。
+- Android 用户推荐安装 TWA 客户端；设备无 Chrome 时会退回默认浏览器打开，属预期行为。
+- 更新提示：Web 页面内容即时更新，无需重装。
 
 ---
 
