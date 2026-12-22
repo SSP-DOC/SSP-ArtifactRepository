@@ -1,93 +1,16 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-20T15:57:18.415Z",
+  "updatedAt": "2026-12-22T03:27:40.000Z",
   "repository": "https://github.com/SSP-DOC/SSP-ArtifactRepository",
   "notice": "SSP 为闭源项目；此索引与分发仓库仅记录已发布版本与安装包，不包含任何源代码。",
+  "distribution": {
+    "active": ["twa", "native-test"],
+    "retired": ["windows", "webview"],
+    "policy": "分发线收敛为 TWA 正式客户端与原生 App 测试版两条；Windows 与 WebView 框架已停止供应，并从公开分发库移除对应 Release 与 tag。",
+    "cleanupAt": "2026-12-22T03:27:40.000Z",
+    "note": "原生 App 测试版待本地 Android Studio 环境就绪后构建发布；发布前公开库仅保留 TWA 一条 Release。"
+  },
   "releases": [
-    {
-      "tag": "v1.0.0-desktop",
-      "name": "SSP Windows 业务版 1.0.0",
-      "channel": "stable",
-      "prerelease": false,
-      "platform": "windows",
-      "businessVersion": "1.0.0",
-      "frameworkVersion": null,
-      "frameworkVersionCode": null,
-      "publishedAt": "2026-12-17T05:12:02Z",
-      "assets": [
-        {
-          "name": "SSP.Setup.1.0.0.exe",
-          "size": 81682501,
-          "contentType": "application/octet-stream",
-          "download": "https://github.com/SSP-DOC/SSP-ArtifactRepository/releases/download/v1.0.0-desktop/SSP.Setup.1.0.0.exe"
-        }
-      ]
-    },
-    {
-      "tag": "v1.0.0-android",
-      "name": "SSP WebView 框架 1.0.0（Android）",
-      "channel": "stable",
-      "prerelease": false,
-      "platform": "android",
-      "businessVersion": "1.0.0",
-      "frameworkVersion": "1.0.0",
-      "frameworkVersionCode": null,
-      "publishedAt": "2026-12-17T07:22:45Z",
-      "assets": [
-        {
-          "name": "SSP-v1.0.0.apk",
-          "size": 21284,
-          "contentType": "application/vnd.android.package-archive",
-          "download": "https://github.com/SSP-DOC/SSP-ArtifactRepository/releases/download/v1.0.0-android/SSP-v1.0.0.apk"
-        }
-      ],
-      "status": "discontinued",
-      "discontinuedAt": "2026-12-20T15:57:18.414Z",
-      "notice": "已于 2026-12-20 停止供应，保留仅供历史追溯，不再推荐下载。",
-      "supersededBy": [
-        "v1.3.0-beta.41-android",
-        "v1.2.0-beta.34-android"
-      ],
-      "announcementUrl": "https://github.com/SSP-DOC/SSP-ArtifactRepository/issues/1"
-    },
-    {
-      "tag": "v1.2.0-beta.34-android",
-      "name": "SSP WebView 框架 1.2.0-beta.34（Android · 竖屏）",
-      "channel": "beta",
-      "prerelease": true,
-      "platform": "android",
-      "businessVersion": "1.9.0-beta.34",
-      "frameworkVersion": "1.2.0-beta.34",
-      "frameworkVersionCode": 4,
-      "publishedAt": "2026-12-19T03:33:55Z",
-      "assets": [
-        {
-          "name": "SSP-WebView-v1.2.0-beta.34.apk",
-          "size": 21286,
-          "contentType": "application/vnd.android.package-archive",
-          "download": "https://github.com/SSP-DOC/SSP-ArtifactRepository/releases/download/v1.2.0-beta.34-android/SSP-WebView-v1.2.0-beta.34.apk"
-        }
-      ]
-    },
-    {
-      "tag": "v1.3.0-beta.39-android",
-      "name": "SSP TWA 客户端 1.3.0-beta.39（Android · Trusted Web Activity）",
-      "channel": "beta",
-      "prerelease": true,
-      "platform": "android",
-      "businessVersion": "1.13.0-beta.39",
-      "frameworkVersion": "1.3.0-beta.39",
-      "frameworkVersionCode": 5,
-      "publishedAt": "2026-12-19T15:38:59.236Z",
-      "assets": [
-        {
-          "name": "SSP-TWA-v1.3.0-beta.39.apk",
-          "size": 25382,
-          "contentType": "application/vnd.android.package-archive",
-          "download": "https://github.com/SSP-DOC/SSP-ArtifactRepository/releases/download/v1.3.0-beta.39-android/SSP-TWA-v1.3.0-beta.39.apk"
-        }
-      ]
-    },
     {
       "tag": "v1.3.0-beta.41-android",
       "name": "SSP TWA 客户端 1.3.0-beta.41（Android · Trusted Web Activity）",
