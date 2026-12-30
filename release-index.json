@@ -1,34 +1,14 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-22T03:27:40.000Z",
+  "updatedAt": "2026-12-30T05:00:00.000Z",
   "repository": "https://github.com/SSP-DOC/SSP-ArtifactRepository",
-  "notice": "SSP 为闭源项目；此索引与分发仓库仅记录已发布版本与安装包，不包含任何源代码。",
+  "notice": "SSP 为闭源项目；此索引与分发仓库仅记录版本清单与迭代记录，不提供任何安装包或源代码。",
   "distribution": {
-    "active": ["twa", "native-test"],
-    "retired": ["windows", "webview"],
-    "policy": "分发线收敛为 TWA 正式客户端与原生 App 测试版两条；Windows 与 WebView 框架已停止供应，并从公开分发库移除对应 Release 与 tag。",
-    "cleanupAt": "2026-12-22T03:27:40.000Z",
-    "note": "原生 App 测试版待本地 Android Studio 环境就绪后构建发布；发布前公开库仅保留 TWA 一条 Release。"
+    "active": ["pwa"],
+    "retired": ["twa", "native-test", "windows", "webview"],
+    "policy": "全域 PWA 单一分发线：线上站点即时更新，浏览器菜单「添加到主屏幕」即可安装；TWA、原生 App 测试版、Windows 业务版与 Android WebView 框架均已停止供应，对应 Release 与 tag 已从公开分发库移除。",
+    "cleanupAt": "2026-12-30T05:00:00.000Z",
+    "note": "公开分发库不再提供 APK/EXE 安装包，仅保留 version.json、release-index.json 与 CHANGELOG.md 供追溯。"
   },
-  "releases": [
-    {
-      "tag": "v1.3.0-beta.41-android",
-      "name": "SSP TWA 客户端 1.3.0-beta.41（Android · Trusted Web Activity）",
-      "channel": "beta",
-      "prerelease": true,
-      "platform": "android",
-      "businessVersion": "1.15.0-beta.41",
-      "frameworkVersion": "1.3.0-beta.41",
-      "frameworkVersionCode": 6,
-      "publishedAt": "2026-12-20T15:33:06.307Z",
-      "assets": [
-        {
-          "name": "SSP-TWA-v1.3.0-beta.41.apk",
-          "size": 41827,
-          "contentType": "application/vnd.android.package-archive",
-          "download": "https://github.com/SSP-DOC/SSP-ArtifactRepository/releases/download/v1.3.0-beta.41-android/SSP-TWA-v1.3.0-beta.41.apk"
-        }
-      ]
-    }
-  ]
+  "releases": []
 }
