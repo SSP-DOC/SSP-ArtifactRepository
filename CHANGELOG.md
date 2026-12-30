@@ -2,20 +2,82 @@
 
 所有重要变更均记录于此。业务版本按 Commit 自动细化，Beta 阶段持续到 2027-01-01。
 
-## 当前最新版本：业务 1.15.0-beta.41 · WebView 框架 1.4.0-beta.41（code 6）
+## 当前最新版本：全域 PWA · 1.21.0-beta.50
 
-当前渠道：**Beta**。正式版计划从 2027-01-01 开始发布；Android 仅提供 WebView 框架，不单独标注业务版本。
+当前渠道：**Beta**。正式版计划从 2027-01-01 开始发布；全域采用 PWA，业务内容随线上即时更新，不再分发 Android/TWA/Windows 安装包。历史框架字段 1.5.0-beta.50（code 8）仅用于版本树回溯。
 
 ### 业务版本 / 框架对应表
 
 | 业务版本 | Windows | Android 框架 | Linux | 官方 Release | 说明 |
 | --- | --- | --- | --- | --- | --- |
-| 1.0.0 | 1.0.0 | 1.0.0 | — | 是 | 官方 Release：Windows 业务版 + Android WebView 框架 |
-| 1.15.0-beta.41 | — | 1.4.0-beta.41 | — | 否 | 当前构建（Beta；Android 仅为 WebView 框架） |
+| 1.21.0-beta.50 | — | 1.5.0-beta.50 | — | 否 | 当前构建（全域 PWA · Beta） |
 
 ### 版本迭代日志
 
-## [1.15.0-beta.41] · 当前最新 - 2026-12-20
+## [1.21.0-beta.50] · 当前最新 - 2026-12-30
+
+- WebView 框架：1.5.0-beta.50（code 8）
+- 官方 Release：否；平台：无
+- 渠道：beta；类型：minor；Commit：b9757b0
+- 变更：feat(pwa): 舍弃 TWA 收敛全域 PWA 并内置开屏动画
+
+## [1.20.1-beta.49] - 2026-12-25
+
+- WebView 框架：1.4.1-beta.42
+- 官方 Release：否；平台：无
+- 渠道：beta；类型：patch；Commit：4cd5126
+- 变更：chore(test): 关停测试站并归档 SSE 试点
+
+## [1.20.0-beta.48] - 2026-12-22
+
+- WebView 框架：1.4.1-beta.42
+- 官方 Release：否；平台：无
+- 渠道：beta；类型：minor；Commit：1dd0c82
+- 变更：feat(test): 搭建隔离测试站并落地 SSE 事件底座试点
+
+## [1.19.1-beta.47] - 2026-12-22
+
+- WebView 框架：1.4.1-beta.42
+- 官方 Release：否；平台：无
+- 渠道：beta；类型：patch；Commit：28bd413
+- 变更：docs: 新增原生客户端三需求一体化技术方案
+
+## [1.19.0-beta.46] - 2026-12-21
+
+- WebView 框架：1.4.1-beta.42
+- 官方 Release：否；平台：无
+- 渠道：beta；类型：minor；Commit：b7357ec
+- 变更：feat(admin): 补全权限开关、统一编号体系并重构标签与工单逻辑
+
+## [1.18.0-beta.45] - 2026-12-21
+
+- WebView 框架：1.4.1-beta.42
+- 官方 Release：否；平台：无
+- 渠道：beta；类型：minor；Commit：72607ad
+- 变更：feat(ui): 收敛功能入口，低频功能统一归入其他服务页并优化双端可达
+
+## [1.17.0-beta.44] - 2026-12-21
+
+- WebView 框架：1.4.1-beta.42
+- 官方 Release：否；平台：无
+- 渠道：beta；类型：minor；Commit：e34e2a0
+- 变更：feat(ui): 暖心树洞并入功能列表，帮助中心移入桌面端头像下拉
+
+## [1.16.0-beta.43] - 2026-12-21
+
+- WebView 框架：1.4.1-beta.42
+- 官方 Release：否；平台：无
+- 渠道：beta；类型：minor；Commit：4cbb362
+- 变更：feat(ui): 版本界面新增各端利弊对比与推荐并下线归档版本
+
+## [1.15.1-beta.42] - 2026-12-20
+
+- WebView 框架：1.4.1-beta.42（code 7）
+- 官方 Release：否；平台：无
+- 渠道：beta；类型：patch；Commit：94397c1
+- 变更：docs(release): 新增 WebView 1.0.0 停供的网站通知文案
+
+## [1.15.0-beta.41] - 2026-12-20
 
 - WebView 框架：1.4.0-beta.41（code 6）
 - 官方 Release：否；平台：无
